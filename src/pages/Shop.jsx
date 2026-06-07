@@ -94,87 +94,89 @@ export default function Shop() {
   )
 
   return (
-    <div className="responsive-flex responsive-sec-pad-full" style={{ display: 'flex', gap: '1.25rem', alignItems: 'flex-start' }}>
-      <aside className="hide-mobile" style={{
-        width: '236px', flexShrink: 0, position: 'sticky', top: '78px',
-        background: '#fff', border: '1px solid #E2E8F0',
-        borderRadius: '0px', padding: '1.25rem',
-      }}>
-        <SidebarContent />
-      </aside>
-
-      <div style={{ flex: 1, minWidth: 0 }}>
-        <div className="scrollbar-hide" style={{
-          display: 'flex', gap: '0.4rem', overflowX: 'auto',
-          marginBottom: '1rem', paddingBottom: '0.25rem',
+    <div className="container responsive-sec-pad-full">
+      <div className="responsive-flex" style={{ display: 'flex', gap: '1.25rem', alignItems: 'flex-start' }}>
+        <aside className="hide-mobile" style={{
+          width: '236px', flexShrink: 0, position: 'sticky', top: '78px',
+          background: '#fff', border: '1px solid #E2E8F0',
+          borderRadius: '0px', padding: '1.25rem',
         }}>
-          {categories.map(cat => (
-            <button key={cat} onClick={() => setActiveCategory(cat)} style={{
-              padding: '0.4rem 0.875rem', borderRadius: '0px', flexShrink: 0,
-              fontSize: '0.78rem', fontWeight: 700, cursor: 'pointer', transition: 'all 0.15s',
-              background: activeCategory === cat ? '#1B4FD8' : '#fff',
-              color: activeCategory === cat ? '#fff' : '#64748B',
-              border: activeCategory === cat ? '1.5px solid #1B4FD8' : '1.5px solid #E2E8F0',
-            }}>{cat}</button>
-          ))}
-        </div>
+          <SidebarContent />
+        </aside>
 
-        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.875rem', flexWrap: 'wrap', gap: '0.5rem' }}>
-          <p style={{ fontSize: '0.82rem', color: '#64748B' }}>
-            Showing <strong style={{ color: '#0A0F1E', fontWeight: 800 }}>{filtered.length}</strong> Products
-            {initSearch && <span> for "<em>{initSearch}</em>"</span>}
-          </p>
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.625rem' }}>
-            <button className="hide-desktop" onClick={() => setMobileFilterOpen(true)} style={{
-              display: 'flex', alignItems: 'center', gap: '0.4rem',
-              border: '1.5px solid #E2E8F0', borderRadius: '0px', background: '#fff',
-              padding: '0.4rem 0.75rem', cursor: 'pointer', fontSize: '0.78rem', fontWeight: 700, color: '#374151',
-            }}>
-              <Filter size={13} /> Filter
-            </button>
-            <select value={sortBy} onChange={e => setSortBy(e.target.value)} style={{
-              border: '1.5px solid #E2E8F0', borderRadius: '0px',
-              padding: '0.4rem 0.75rem', fontSize: '0.78rem', color: '#374151',
-              background: '#fff', cursor: 'pointer', outline: 'none', fontWeight: 600,
-            }}>
-              <option value="featured">Featured</option>
-              <option value="price-asc">Price: Low → High</option>
-              <option value="price-desc">Price: High → Low</option>
-              <option value="rating">Top Rated</option>
-            </select>
+        <div style={{ flex: 1, minWidth: 0 }}>
+          <div className="scrollbar-hide" style={{
+            display: 'flex', gap: '0.4rem', overflowX: 'auto',
+            marginBottom: '1rem', paddingBottom: '0.25rem',
+          }}>
+            {categories.map(cat => (
+              <button key={cat} onClick={() => setActiveCategory(cat)} style={{
+                padding: '0.4rem 0.875rem', borderRadius: '0px', flexShrink: 0,
+                fontSize: '0.78rem', fontWeight: 700, cursor: 'pointer', transition: 'all 0.15s',
+                background: activeCategory === cat ? '#1B4FD8' : '#fff',
+                color: activeCategory === cat ? '#fff' : '#64748B',
+                border: activeCategory === cat ? '1.5px solid #1B4FD8' : '1.5px solid #E2E8F0',
+              }}>{cat}</button>
+            ))}
           </div>
-        </div>
 
-        {filtered.length === 0 ? (
-          <div style={{ textAlign: 'center', padding: '4rem 0' }}>
-            <div style={{ width: '64px', height: '64px', borderRadius: '0px', background: '#F1F5F9', display: 'flex', alignItems: 'center', justifyContent: 'center', margin: '0 auto 1rem' }}>
-              <Filter size={28} color="#CBD5E1" />
+          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.875rem', flexWrap: 'wrap', gap: '0.5rem' }}>
+            <p style={{ fontSize: '0.82rem', color: '#64748B' }}>
+              Showing <strong style={{ color: '#0A0F1E', fontWeight: 800 }}>{filtered.length}</strong> Products
+              {initSearch && <span> for "<em>{initSearch}</em>"</span>}
+            </p>
+            <div style={{ display: 'flex', alignItems: 'center', gap: '0.625rem' }}>
+              <button className="hide-desktop" onClick={() => setMobileFilterOpen(true)} style={{
+                display: 'flex', alignItems: 'center', gap: '0.4rem',
+                border: '1.5px solid #E2E8F0', borderRadius: '0px', background: '#fff',
+                padding: '0.4rem 0.75rem', cursor: 'pointer', fontSize: '0.78rem', fontWeight: 700, color: '#374151',
+              }}>
+                <Filter size={13} /> Filter
+              </button>
+              <select value={sortBy} onChange={e => setSortBy(e.target.value)} style={{
+                border: '1.5px solid #E2E8F0', borderRadius: '0px',
+                padding: '0.4rem 0.75rem', fontSize: '0.78rem', color: '#374151',
+                background: '#fff', cursor: 'pointer', outline: 'none', fontWeight: 600,
+              }}>
+                <option value="featured">Featured</option>
+                <option value="price-asc">Price: Low → High</option>
+                <option value="price-desc">Price: High → Low</option>
+                <option value="rating">Top Rated</option>
+              </select>
             </div>
-            <p style={{ fontSize: '1rem', fontWeight: 700, color: '#0A0F1E', marginBottom: '0.375rem' }}>No products found</p>
-            <p style={{ fontSize: '0.82rem', color: '#64748B', marginBottom: '1.25rem' }}>Try adjusting your filters</p>
-            <button className="btn btn-primary" onClick={clearAll} style={{ borderRadius: '0px' }}>Clear Filters</button>
           </div>
-        ) : (
-          <div className="grid-products-shop">
-            {filtered.map(p => <ProductCard key={p.id} product={p} size="lg" />)}
+
+          {filtered.length === 0 ? (
+            <div style={{ textAlign: 'center', padding: '4rem 0' }}>
+              <div style={{ width: '64px', height: '64px', borderRadius: '0px', background: '#F1F5F9', display: 'flex', alignItems: 'center', justifyContent: 'center', margin: '0 auto 1rem' }}>
+                <Filter size={28} color="#CBD5E1" />
+              </div>
+              <p style={{ fontSize: '1rem', fontWeight: 700, color: '#0A0F1E', marginBottom: '0.375rem' }}>No products found</p>
+              <p style={{ fontSize: '0.82rem', color: '#64748B', marginBottom: '1.25rem' }}>Try adjusting your filters</p>
+              <button className="btn btn-primary" onClick={clearAll} style={{ borderRadius: '0px' }}>Clear Filters</button>
+            </div>
+          ) : (
+            <div className="grid-products-shop">
+              {filtered.map(p => <ProductCard key={p.id} product={p} size="lg" />)}
+            </div>
+          )}
+        </div>
+
+        {mobileFilterOpen && (
+          <div className="overlay" style={{ zIndex: 300, alignItems: 'flex-end' }} onClick={() => setMobileFilterOpen(false)}>
+            <div style={{
+              background: '#fff', borderRadius: '0px',
+              padding: '1.25rem', width: '100%', maxHeight: '80vh', overflowY: 'auto',
+              animation: 'fadeIn 0.2s ease',
+            }} onClick={e => e.stopPropagation()}>
+              <SidebarContent />
+              <button className="btn btn-primary btn-full" style={{ marginTop: '1rem', borderRadius: '0px' }} onClick={() => setMobileFilterOpen(false)}>
+                Apply Filters
+              </button>
+            </div>
           </div>
         )}
       </div>
-
-      {mobileFilterOpen && (
-        <div className="overlay" style={{ zIndex: 300, alignItems: 'flex-end' }} onClick={() => setMobileFilterOpen(false)}>
-          <div style={{
-            background: '#fff', borderRadius: '0px',
-            padding: '1.25rem', width: '100%', maxHeight: '80vh', overflowY: 'auto',
-            animation: 'fadeIn 0.2s ease',
-          }} onClick={e => e.stopPropagation()}>
-            <SidebarContent />
-            <button className="btn btn-primary btn-full" style={{ marginTop: '1rem', borderRadius: '0px' }} onClick={() => setMobileFilterOpen(false)}>
-              Apply Filters
-            </button>
-          </div>
-        </div>
-      )}
     </div>
   )
 }

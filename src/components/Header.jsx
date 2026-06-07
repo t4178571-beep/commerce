@@ -173,7 +173,7 @@ export default function Header() {
               {cartCount > 0 && (
                 <span style={{
                   position: 'absolute', top: '2px', right: '2px',
-                  background: '#F97316', color: '#fff', borderRadius: '0px',
+                  background: '#1B4FD8', color: '#fff', borderRadius: '0px',
                   width: '16px', height: '16px', fontSize: '0.62rem', fontWeight: 800,
                   display: 'flex', alignItems: 'center', justifyContent: 'center',
                 }}>{cartCount > 9 ? '9+' : cartCount}</span>

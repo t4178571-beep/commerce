@@ -4,7 +4,7 @@
   --primary: #1B4FD8;
   --primary-dark: #1438A8;
   --primary-light: #EEF2FF;
-  --accent: #F97316;
+  --accent: #3B82F6;
   --bg: #F8F9FA;
   --card-bg: #FFFFFF;
   --dark: #0A0F1E;
@@ -17,6 +17,21 @@
   --success: #10B981;
   --danger: #EF4444;
   --warning: #F59E0B;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+.responsive-sec-pad {
+  padding: 3rem 0;
+}
+.responsive-sec-pad-full {
+  padding: 3rem 0;
 }
 
 html { scroll-behavior: smooth; }
@@ -106,7 +121,7 @@ ul, ol { list-style: none; }
   background: var(--accent); color: #fff; border: 2px solid var(--accent);
 }
 .btn-secondary:hover {
-  background: #ea6c0a; border-color: #ea6c0a; transform: translateY(-1px);
+  background: #2563EB; border-color: #2563EB; transform: translateY(-1px);
 }
 .btn-dark {
   background: var(--dark); color: #fff; border: 2px solid var(--dark);
@@ -130,7 +145,7 @@ ul, ol { list-style: none; }
 .btn-sm { padding: 0.4rem 0.875rem; font-size: 0.8rem; }
 .btn-lg { padding: 0.8rem 1.75rem; font-size: 0.95rem; }
 .btn-full { width: 100%; }
-
+ 
 .card {
   background: var(--card-bg);
   border: 1px solid var(--border);
@@ -138,7 +153,7 @@ ul, ol { list-style: none; }
   transition: border-color 0.2s, box-shadow 0.2s;
 }
 .card:hover { border-color: var(--border-dark); box-shadow: 0 4px 16px rgba(0,0,0,0.08); }
-
+ 
 .badge {
   display: inline-flex; align-items: center;
   padding: 0.2rem 0.6rem; border-radius: 0px;
@@ -146,7 +161,7 @@ ul, ol { list-style: none; }
   text-transform: uppercase;
 }
 .badge-blue { background: var(--primary-light); color: var(--primary); }
-.badge-orange { background: #FFF7ED; color: var(--accent); }
+.badge-orange { background: #EFF6FF; color: var(--accent); }
 .badge-green { background: #ECFDF5; color: var(--success); }
 .badge-red { background: #FEF2F2; color: var(--danger); }
 .badge-dark { background: #F1F5F9; color: var(--text-primary); }
@@ -233,10 +248,10 @@ ul, ol { list-style: none; }
     padding: 0.875rem !important;
   }
   .responsive-sec-pad {
-    padding: 1rem 0.75rem 0 !important;
+    padding: 1.75rem 0 !important;
   }
   .responsive-sec-pad-full {
-    padding: 1rem 0.75rem !important;
+    padding: 1.75rem 1rem !important;
   }
   
   /* Flex direction change on mobile */

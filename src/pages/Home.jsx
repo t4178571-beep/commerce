@@ -97,7 +97,7 @@ function AdPopup({ onClose }) {
                   <p style={{ fontSize: '0.78rem', fontWeight: 700, color: '#0A0F1E', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>{p.name}</p>
                   <p style={{ fontSize: '0.83rem', fontWeight: 800, color: '#1B4FD8', marginTop: '0.1rem' }}>₹{p.price.toLocaleString()}</p>
                 </div>
-                <span style={{ fontSize: '0.72rem', color: '#F97316', fontWeight: 700, flexShrink: 0 }}>Grab →</span>
+                <span style={{ fontSize: '0.72rem', color: '#1B4FD8', fontWeight: 700, flexShrink: 0 }}>Grab →</span>
               </div>
             ))}
           </div>
@@ -181,282 +181,294 @@ export default function Home() {
 
       {/* ── HERO ── */}
       <section className="responsive-sec-pad">
-        <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
-          {/* Main hero card */}
-          <div className="hero-card" style={{
-            flex: '2 1 340px', background: '#0A0F1E',
-            borderRadius: '0px', padding: '2.5rem 2rem',
-            position: 'relative', overflow: 'hidden',
-            minHeight: '280px', display: 'flex', flexDirection: 'column', justifyContent: 'center',
-          }}>
-            <div style={{ position: 'absolute', right: '-24px', bottom: '-24px', opacity: 0.06 }}>
-              <Zap size={200} color="#fff" />
-            </div>
-            <div style={{
-              position: 'absolute', top: 0, right: 0, bottom: 0, width: '4px',
-              background: '#1B4FD8',
-            }} />
-            <span style={{
-              display: 'inline-flex', alignItems: 'center', gap: '0.3rem',
-              background: '#1B4FD8', color: '#fff',
-              borderRadius: '0px', padding: '0.3rem 0.75rem',
-              fontSize: '0.72rem', fontWeight: 800, marginBottom: '1rem',
-              width: 'fit-content', letterSpacing: '0.06em', textTransform: 'uppercase',
+        <div className="container">
+          <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
+            {/* Main hero card */}
+            <div className="hero-card" style={{
+              flex: '2 1 340px', background: '#0A0F1E',
+              borderRadius: '0px', padding: '2.5rem 2rem',
+              position: 'relative', overflow: 'hidden',
+              minHeight: '280px', display: 'flex', flexDirection: 'column', justifyContent: 'center',
             }}>
-              <Zap size={11} /> New Arrivals
-            </span>
-            <h1 style={{
-              fontSize: 'clamp(1.4rem, 3.5vw, 2.1rem)', fontWeight: 900,
-              color: '#fff', lineHeight: 1.15, marginBottom: '0.875rem',
-              maxWidth: '380px', letterSpacing: '-0.03em',
-            }}>
-              Power Your World with Quality Electronics
-            </h1>
-            <p style={{ color: '#64748B', fontSize: '0.9rem', marginBottom: '1.75rem', lineHeight: 1.6 }}>
-              Shop trusted brands at best prices. 12+ categories, 100+ brands.
-            </p>
-            <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap' }}>
-              <button className="btn btn-primary btn-lg" onClick={() => navigate('/shop')} style={{ borderRadius: '0px' }}>
-                Shop Now <ArrowRight size={16} />
-              </button>
-              <button className="btn btn-outline-white btn-lg" onClick={() => navigate('/shop?category=Fans')} style={{ borderRadius: '0px' }}>
-                Browse Deals
-              </button>
-            </div>
-          </div>
-
-          {/* 4 promo cards */}
-          <div className="grid-promo-cards" style={{ flex: '1 1 200px', display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0.75rem' }}>
-            {[
-              { icon: Truck,       label: 'Free Shipping',   sub: 'Orders ₹500+',     bg: '#fff',     border: '#E2E8F0',  textC: '#0A0F1E', subC: '#64748B', iconC: '#1B4FD8', iconBg: '#EEF2FF' },
-              { icon: Tag,         label: 'Best Prices',     sub: 'Top brand deals',  bg: '#1B4FD8',  border: '#1B4FD8',  textC: '#fff',    subC: 'rgba(255,255,255,0.65)', iconC: '#fff', iconBg: 'rgba(255,255,255,0.15)' },
-              { icon: RotateCcw,   label: 'Easy Returns',    sub: 'Within 60 days',   bg: '#0A0F1E',  border: '#0A0F1E',  textC: '#fff',    subC: '#64748B',  iconC: '#60A5FA', iconBg: '#1A1F35' },
-              { icon: ShieldCheck, label: 'Safe Checkout',   sub: '100% secure',      bg: '#fff',     border: '#E2E8F0',  textC: '#0A0F1E', subC: '#64748B', iconC: '#10B981', iconBg: '#ECFDF5' },
-            ].map((card, i) => (
-              <div key={i} style={{
-                background: card.bg, borderRadius: '0px', padding: '1.25rem',
-                border: `1.5px solid ${card.border}`,
-                display: 'flex', flexDirection: 'column', gap: '0.5rem',
-              }}>
-                <div style={{
-                  width: '36px', height: '36px', borderRadius: '0px',
-                  background: card.iconBg,
-                  display: 'flex', alignItems: 'center', justifyContent: 'center',
-                }}>
-                  <card.icon size={18} color={card.iconC} />
-                </div>
-                <p style={{ fontWeight: 700, fontSize: '0.82rem', color: card.textC, lineHeight: 1.3 }}>{card.label}</p>
-                <p style={{ fontSize: '0.73rem', color: card.subC }}>{card.sub}</p>
+              <div style={{ position: 'absolute', right: '-24px', bottom: '-24px', opacity: 0.06 }}>
+                <Zap size={200} color="#fff" />
               </div>
-            ))}
+              <div style={{
+                position: 'absolute', top: 0, right: 0, bottom: 0, width: '4px',
+                background: '#1B4FD8',
+              }} />
+              <span style={{
+                display: 'inline-flex', alignItems: 'center', gap: '0.3rem',
+                background: '#1B4FD8', color: '#fff',
+                borderRadius: '0px', padding: '0.3rem 0.75rem',
+                fontSize: '0.72rem', fontWeight: 800, marginBottom: '1rem',
+                width: 'fit-content', letterSpacing: '0.06em', textTransform: 'uppercase',
+              }}>
+                <Zap size={11} /> New Arrivals
+              </span>
+              <h1 style={{
+                fontSize: 'clamp(1.4rem, 3.5vw, 2.1rem)', fontWeight: 900,
+                color: '#fff', lineHeight: 1.15, marginBottom: '0.875rem',
+                maxWidth: '380px', letterSpacing: '-0.03em',
+              }}>
+                Power Your World with Quality Electronics
+              </h1>
+              <p style={{ color: '#64748B', fontSize: '0.9rem', marginBottom: '1.75rem', lineHeight: 1.6 }}>
+                Shop trusted brands at best prices. 12+ categories, 100+ brands.
+              </p>
+              <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap' }}>
+                <button className="btn btn-primary btn-lg" onClick={() => navigate('/shop')} style={{ borderRadius: '0px' }}>
+                  Shop Now <ArrowRight size={16} />
+                </button>
+                <button className="btn btn-outline-white btn-lg" onClick={() => navigate('/shop?category=Fans')} style={{ borderRadius: '0px' }}>
+                  Browse Deals
+                </button>
+              </div>
+            </div>
+
+            {/* 4 promo cards */}
+            <div className="grid-promo-cards" style={{ flex: '1 1 200px', display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0.75rem' }}>
+              {[
+                { icon: Truck,       label: 'Free Shipping',   sub: 'Orders ₹500+',     bg: '#fff',     border: '#E2E8F0',  textC: '#0A0F1E', subC: '#64748B', iconC: '#1B4FD8', iconBg: '#EEF2FF' },
+                { icon: Tag,         label: 'Best Prices',     sub: 'Top brand deals',  bg: '#1B4FD8',  border: '#1B4FD8',  textC: '#fff',    subC: 'rgba(255,255,255,0.65)', iconC: '#fff', iconBg: 'rgba(255,255,255,0.15)' },
+                { icon: RotateCcw,   label: 'Easy Returns',    sub: 'Within 60 days',   bg: '#0A0F1E',  border: '#0A0F1E',  textC: '#fff',    subC: '#64748B',  iconC: '#60A5FA', iconBg: '#1A1F35' },
+                { icon: ShieldCheck, label: 'Safe Checkout',   sub: '100% secure',      bg: '#fff',     border: '#E2E8F0',  textC: '#0A0F1E', subC: '#64748B', iconC: '#10B981', iconBg: '#ECFDF5' },
+              ].map((card, i) => (
+                <div key={i} style={{
+                  background: card.bg, borderRadius: '0px', padding: '1.25rem',
+                  border: `1.5px solid ${card.border}`,
+                  display: 'flex', flexDirection: 'column', gap: '0.5rem',
+                }}>
+                  <div style={{
+                    width: '36px', height: '36px', borderRadius: '0px',
+                    background: card.iconBg,
+                    display: 'flex', alignItems: 'center', justifyContent: 'center',
+                  }}>
+                    <card.icon size={18} color={card.iconC} />
+                  </div>
+                  <p style={{ fontWeight: 700, fontSize: '0.82rem', color: card.textC, lineHeight: 1.3 }}>{card.label}</p>
+                  <p style={{ fontSize: '0.73rem', color: card.subC }}>{card.sub}</p>
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </section>
 
       {/* ── FEATURED PRODUCTS ── */}
       <section className="responsive-sec-pad">
-        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1rem' }}>
-          <div>
-            <h2 className="section-heading">Featured Products</h2>
-            <p style={{ fontSize: '0.8rem', color: '#64748B', marginTop: '0.2rem' }}>Handpicked for you</p>
+        <div className="container">
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1rem' }}>
+            <div>
+              <h2 className="section-heading">Featured Products</h2>
+              <p style={{ fontSize: '0.8rem', color: '#64748B', marginTop: '0.2rem' }}>Handpicked for you</p>
+            </div>
+            <button onClick={() => navigate('/shop')} style={{
+              background: 'transparent', border: '1.5px solid #E2E8F0',
+              borderRadius: '0px', padding: '0.4rem 0.875rem', cursor: 'pointer',
+              fontSize: '0.82rem', fontWeight: 700, color: '#1B4FD8',
+              display: 'flex', alignItems: 'center', gap: '0.3rem', transition: 'all 0.15s',
+            }}
+              onMouseEnter={e => { e.currentTarget.style.background = '#EEF2FF'; e.currentTarget.style.borderColor = '#1B4FD8' }}
+              onMouseLeave={e => { e.currentTarget.style.background = 'transparent'; e.currentTarget.style.borderColor = '#E2E8F0' }}
+            >
+              View All <ArrowRight size={13} />
+            </button>
           </div>
-          <button onClick={() => navigate('/shop')} style={{
-            background: 'transparent', border: '1.5px solid #E2E8F0',
-            borderRadius: '0px', padding: '0.4rem 0.875rem', cursor: 'pointer',
-            fontSize: '0.82rem', fontWeight: 700, color: '#1B4FD8',
-            display: 'flex', alignItems: 'center', gap: '0.3rem', transition: 'all 0.15s',
-          }}
-            onMouseEnter={e => { e.currentTarget.style.background = '#EEF2FF'; e.currentTarget.style.borderColor = '#1B4FD8' }}
-            onMouseLeave={e => { e.currentTarget.style.background = 'transparent'; e.currentTarget.style.borderColor = '#E2E8F0' }}
-          >
-            View All <ArrowRight size={13} />
-          </button>
-        </div>
-        <div className="scrollbar-hide" style={{ display: 'flex', gap: '0.875rem', overflowX: 'auto', paddingBottom: '0.75rem' }}>
-          {products.map(p => <ProductCard key={p.id} product={p} />)}
+          <div className="scrollbar-hide" style={{ display: 'flex', gap: '0.875rem', overflowX: 'auto', paddingBottom: '0.75rem' }}>
+            {products.map(p => <ProductCard key={p.id} product={p} />)}
+          </div>
         </div>
       </section>
 
       {/* ── USP STRIP ── */}
       <section className="responsive-sec-pad">
-        <div className="grid-usp-strip" style={{
-          background: '#fff', border: '1px solid #E2E8F0', borderRadius: '0px',
-          display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))',
-        }}>
-          {[
-            { icon: Truck,       title: 'Fast Free Shipping',  sub: 'On orders over ₹500' },
-            { icon: Clock,       title: 'Next Day Delivery',   sub: 'Select pincodes' },
-            { icon: ShieldCheck, title: 'Secure Payment',      sub: '100% safe checkout' },
-          ].map((item, i) => (
-            <div key={i} className="grid-usp-item" style={{
-              display: 'flex', alignItems: 'center', gap: '0.875rem',
-              padding: '1.25rem 1.5rem',
-              borderRight: i < 2 ? '1px solid #E2E8F0' : 'none',
-            }}>
-              <div style={{
-                width: '44px', height: '44px', borderRadius: '0px',
-                background: '#EEF2FF', display: 'flex', alignItems: 'center',
-                justifyContent: 'center', flexShrink: 0,
+        <div className="container">
+          <div className="grid-usp-strip" style={{
+            background: '#fff', border: '1px solid #E2E8F0', borderRadius: '0px',
+            display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))',
+          }}>
+            {[
+              { icon: Truck,       title: 'Fast Free Shipping',  sub: 'On orders over ₹500' },
+              { icon: Clock,       title: 'Next Day Delivery',   sub: 'Select pincodes' },
+              { icon: ShieldCheck, title: 'Secure Payment',      sub: '100% safe checkout' },
+            ].map((item, i) => (
+              <div key={i} className="grid-usp-item" style={{
+                display: 'flex', alignItems: 'center', gap: '0.875rem',
+                padding: '1.25rem 1.5rem',
+                borderRight: i < 2 ? '1px solid #E2E8F0' : 'none',
               }}>
-                <item.icon size={21} color="#1B4FD8" />
+                <div style={{
+                  width: '44px', height: '44px', borderRadius: '0px',
+                  background: '#EEF2FF', display: 'flex', alignItems: 'center',
+                  justifyContent: 'center', flexShrink: 0,
+                }}>
+                  <item.icon size={21} color="#1B4FD8" />
+                </div>
+                <div>
+                  <p style={{ fontWeight: 700, fontSize: '0.875rem', color: '#0A0F1E' }}>{item.title}</p>
+                  <p style={{ fontSize: '0.77rem', color: '#64748B', marginTop: '0.1rem' }}>{item.sub}</p>
+                </div>
               </div>
-              <div>
-                <p style={{ fontWeight: 700, fontSize: '0.875rem', color: '#0A0F1E' }}>{item.title}</p>
-                <p style={{ fontSize: '0.77rem', color: '#64748B', marginTop: '0.1rem' }}>{item.sub}</p>
-              </div>
-            </div>
-          ))}
+            ))}
+          </div>
         </div>
       </section>
 
       {/* ── CATEGORY PROMO ── */}
       <section className="responsive-sec-pad">
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '0.875rem' }}>
-          {[
-            { title: 'Wires & Cables', sub: 'ISI certified, all gauges', icon: Cable,    bg: '#1B4FD8', cat: 'Wires & Cables' },
-            { title: 'Fans & Coolers', sub: 'Stay cool this summer',     icon: Wind,     bg: '#0A0F1E', cat: 'Fans' },
-            { title: 'Water Pumps',    sub: 'Industrial & domestic',      icon: Droplets, bg: '#1438A8', cat: 'Water Pumps' },
-          ].map((card, i) => (
-            <div key={i} style={{
-              background: card.bg, borderRadius: '0px', padding: '1.75rem',
-              display: 'flex', flexDirection: 'column', gap: '0.625rem',
-              position: 'relative', overflow: 'hidden', minHeight: '170px',
-            }}>
-              <div style={{ position: 'absolute', right: '1rem', bottom: '1rem', opacity: 0.08 }}>
-                <card.icon size={80} color="#fff" />
-              </div>
-              <div style={{
-                width: '42px', height: '42px', background: 'rgba(255,255,255,0.12)',
-                borderRadius: '0px', display: 'flex', alignItems: 'center', justifyContent: 'center',
+        <div className="container">
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '0.875rem' }}>
+            {[
+              { title: 'Wires & Cables', sub: 'ISI certified, all gauges', icon: Cable,    bg: '#1B4FD8', cat: 'Wires & Cables' },
+              { title: 'Fans & Coolers', sub: 'Stay cool this summer',     icon: Wind,     bg: '#0A0F1E', cat: 'Fans' },
+              { title: 'Water Pumps',    sub: 'Industrial & domestic',      icon: Droplets, bg: '#1438A8', cat: 'Water Pumps' },
+            ].map((card, i) => (
+              <div key={i} style={{
+                background: card.bg, borderRadius: '0px', padding: '1.75rem',
+                display: 'flex', flexDirection: 'column', gap: '0.625rem',
+                position: 'relative', overflow: 'hidden', minHeight: '170px',
               }}>
-                <card.icon size={22} color="#fff" />
+                <div style={{ position: 'absolute', right: '1rem', bottom: '1rem', opacity: 0.08 }}>
+                  <card.icon size={80} color="#fff" />
+                </div>
+                <div style={{
+                  width: '42px', height: '42px', background: 'rgba(255,255,255,0.12)',
+                  borderRadius: '0px', display: 'flex', alignItems: 'center', justifyContent: 'center',
+                }}>
+                  <card.icon size={22} color="#fff" />
+                </div>
+                <p style={{ fontWeight: 800, fontSize: '1rem', color: '#fff', letterSpacing: '-0.02em' }}>{card.title}</p>
+                <p style={{ fontSize: '0.78rem', color: 'rgba(255,255,255,0.55)' }}>{card.sub}</p>
+                <button onClick={() => navigate(`/shop?category=${encodeURIComponent(card.cat)}`)}
+                  className="btn btn-outline-white btn-sm" style={{ width: 'fit-content', marginTop: '0.25rem', borderRadius: '0px' }}>
+                  Explore Range <ArrowRight size={12} />
+                </button>
               </div>
-              <p style={{ fontWeight: 800, fontSize: '1rem', color: '#fff', letterSpacing: '-0.02em' }}>{card.title}</p>
-              <p style={{ fontSize: '0.78rem', color: 'rgba(255,255,255,0.55)' }}>{card.sub}</p>
-              <button onClick={() => navigate(`/shop?category=${encodeURIComponent(card.cat)}`)}
-                className="btn btn-outline-white btn-sm" style={{ width: 'fit-content', marginTop: '0.25rem', borderRadius: '0px' }}>
-                Explore Range <ArrowRight size={12} />
-              </button>
-            </div>
-          ))}
+            ))}
+          </div>
         </div>
       </section>
 
       {/* ── FLASH DEALS ── */}
       <section className="responsive-sec-pad">
-        <div style={{
-          background: '#0A0F1E', borderRadius: '0px',
-          padding: '1.5rem',
-        }}>
+        <div className="container">
           <div style={{
-            display: 'flex', alignItems: 'center', justifyContent: 'space-between',
-            marginBottom: '1.25rem', flexWrap: 'wrap', gap: '0.75rem',
+            background: '#0A0F1E', borderRadius: '0px',
+            padding: '1.5rem',
           }}>
-            <div style={{ display: 'flex', alignItems: 'center', gap: '0.625rem' }}>
-              <div style={{
-                background: '#F97316', width: '32px', height: '32px',
-                borderRadius: '0px', display: 'flex', alignItems: 'center', justifyContent: 'center',
-              }}>
-                <Flame size={17} color="#fff" />
-              </div>
-              <div>
-                <h2 style={{ color: '#fff', fontWeight: 800, fontSize: '1.1rem', letterSpacing: '-0.02em' }}>Flash Deals</h2>
-                <p style={{ color: '#475569', fontSize: '0.73rem' }}>Limited stock — grab fast</p>
-              </div>
-            </div>
             <div style={{
-              display: 'flex', alignItems: 'center', gap: '0.5rem',
-              background: '#1A1F35', border: '1px solid #2D3555',
-              borderRadius: '0px', padding: '0.5rem 1rem',
+              display: 'flex', alignItems: 'center', justifyContent: 'space-between',
+              marginBottom: '1.25rem', flexWrap: 'wrap', gap: '0.75rem',
             }}>
-              <span style={{ color: '#64748B', fontSize: '0.72rem', fontWeight: 600, textTransform: 'uppercase', letterSpacing: '0.06em' }}>Ends in</span>
-              <span style={{ color: '#F97316', fontWeight: 800, fontSize: '1rem', fontFamily: 'monospace', letterSpacing: '0.05em' }}>
-                {countdown}
-              </span>
-            </div>
-          </div>
-
-          <div className="scrollbar-hide" style={{ display: 'flex', gap: '0.875rem', overflowX: 'auto', paddingBottom: '0.5rem' }}>
-            {flashDeals.map(deal => (
-              <div key={deal.id} onClick={() => navigate(`/product/${deal.id}`)} style={{
-                minWidth: '168px', width: '168px', background: '#fff',
-                borderRadius: '0px', cursor: 'pointer', flexShrink: 0,
-                border: '1px solid #E2E8F0', overflow: 'hidden',
-                position: 'relative', transition: 'border-color 0.15s',
-              }}
-                onMouseEnter={e => e.currentTarget.style.borderColor = '#1B4FD8'}
-                onMouseLeave={e => e.currentTarget.style.borderColor = '#E2E8F0'}
-              >
+              <div style={{ display: 'flex', alignItems: 'center', gap: '0.625rem' }}>
                 <div style={{
-                  position: 'absolute', top: '0.5rem', left: '0.5rem', zIndex: 1,
-                  background: '#F97316', color: '#fff', borderRadius: '0px',
-                  padding: '0.15rem 0.5rem', fontSize: '0.65rem', fontWeight: 800, letterSpacing: '0.04em',
+                  background: '#1B4FD8', width: '32px', height: '32px',
+                  borderRadius: '0px', display: 'flex', alignItems: 'center', justifyContent: 'center',
                 }}>
-                  -{deal.discount}% OFF
+                  <Flame size={17} color="#fff" />
                 </div>
-                <ProductImage product={deal} height={120} />
-                <div style={{ padding: '0.75rem' }}>
-                  <p style={{
-                    fontSize: '0.77rem', fontWeight: 700, color: '#0A0F1E',
-                    marginBottom: '0.3rem', display: '-webkit-box',
-                    WebkitLineClamp: 2, WebkitBoxOrient: 'vertical', overflow: 'hidden', lineHeight: 1.4,
-                  }}>{deal.name}</p>
-                  <p style={{ fontSize: '0.7rem', color: '#94A3B8', textDecoration: 'line-through' }}>
-                    ₹{deal.price.toLocaleString()}
-                  </p>
-                  <p style={{ fontSize: '0.95rem', fontWeight: 800, color: '#F97316', marginBottom: '0.5rem' }}>
-                    ₹{deal.dealPrice.toLocaleString()}
-                  </p>
-                  <button className="btn btn-primary btn-sm btn-full"
-                    style={{ borderRadius: '0px', fontSize: '0.73rem' }}
-                    onClick={e => { e.stopPropagation(); addToCart(deal) }}>
-                    Add to Cart
-                  </button>
+                <div>
+                  <h2 style={{ color: '#fff', fontWeight: 800, fontSize: '1.1rem', letterSpacing: '-0.02em' }}>Flash Deals</h2>
+                  <p style={{ color: '#475569', fontSize: '0.73rem' }}>Limited stock — grab fast</p>
                 </div>
               </div>
-            ))}
+              <div style={{
+                display: 'flex', alignItems: 'center', gap: '0.5rem',
+                background: '#1A1F35', border: '1px solid #2D3555',
+                borderRadius: '0px', padding: '0.5rem 1rem',
+              }}>
+                <span style={{ color: '#64748B', fontSize: '0.72rem', fontWeight: 600, textTransform: 'uppercase', letterSpacing: '0.06em' }}>Ends in</span>
+                <span style={{ color: '#3B82F6', fontWeight: 800, fontSize: '1rem', fontFamily: 'monospace', letterSpacing: '0.05em' }}>
+                  {countdown}
+                </span>
+              </div>
+            </div>
+
+            <div className="scrollbar-hide" style={{ display: 'flex', gap: '0.875rem', overflowX: 'auto', paddingBottom: '0.5rem' }}>
+              {flashDeals.map(deal => (
+                <div key={deal.id} onClick={() => navigate(`/product/${deal.id}`)} style={{
+                  minWidth: '168px', width: '168px', background: '#fff',
+                  borderRadius: '0px', cursor: 'pointer', flexShrink: 0,
+                  border: '1px solid #E2E8F0', overflow: 'hidden',
+                  position: 'relative', transition: 'border-color 0.15s',
+                }}
+                  onMouseEnter={e => e.currentTarget.style.borderColor = '#1B4FD8'}
+                  onMouseLeave={e => e.currentTarget.style.borderColor = '#E2E8F0'}
+                >
+                  <div style={{
+                    position: 'absolute', top: '0.5rem', left: '0.5rem', zIndex: 1,
+                    background: '#1B4FD8', color: '#fff', borderRadius: '0px',
+                    padding: '0.15rem 0.5rem', fontSize: '0.65rem', fontWeight: 800, letterSpacing: '0.04em',
+                  }}>
+                    -{deal.discount}% OFF
+                  </div>
+                  <ProductImage product={deal} height={120} />
+                  <div style={{ padding: '0.75rem' }}>
+                    <p style={{
+                      fontSize: '0.77rem', fontWeight: 700, color: '#0A0F1E',
+                      marginBottom: '0.3rem', display: '-webkit-box',
+                      WebkitLineClamp: 2, WebkitBoxOrient: 'vertical', overflow: 'hidden', lineHeight: 1.4,
+                    }}>{deal.name}</p>
+                    <p style={{ fontSize: '0.7rem', color: '#94A3B8', textDecoration: 'line-through' }}>
+                      ₹{deal.price.toLocaleString()}
+                    </p>
+                    <p style={{ fontSize: '0.95rem', fontWeight: 800, color: '#1B4FD8', marginBottom: '0.5rem' }}>
+                      ₹{deal.dealPrice.toLocaleString()}
+                    </p>
+                    <button className="btn btn-primary btn-sm btn-full"
+                      style={{ borderRadius: '0px', fontSize: '0.73rem' }}
+                      onClick={e => { e.stopPropagation(); addToCart(deal) }}>
+                      Add to Cart
+                    </button>
+                  </div>
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </section>
 
       {/* ── BRANDS MARQUEE ── */}
-      <section style={{ padding: '1.75rem 0 1.75rem' }}>
-        <div style={{ textAlign: 'center', marginBottom: '1.25rem', padding: '0 1.5rem' }}>
-          <p style={{ fontSize: '0.72rem', fontWeight: 800, color: '#94A3B8', textTransform: 'uppercase', letterSpacing: '0.12em' }}>
-            Trusted by 10,000+ customers
-          </p>
-          <h2 style={{ fontSize: '1.2rem', fontWeight: 800, color: '#0A0F1E', marginTop: '0.3rem', letterSpacing: '-0.02em' }}>
-            Our Trusted Brands
-          </h2>
-        </div>
-        <div style={{ overflow: 'hidden' }}>
-          <div className="marquee-track-left" style={{ marginBottom: '0.625rem' }}>
-            {brandList.map((brand, i) => (
-              <div key={i} style={{
-                background: '#fff', border: '1px solid #E2E8F0',
-                borderRadius: '0px', padding: '0.625rem 1.5rem',
-                margin: '0 0.4rem', fontWeight: 800, fontSize: '0.83rem',
-                color: '#0A0F1E', whiteSpace: 'nowrap', flexShrink: 0,
-                transition: 'all 0.15s', cursor: 'default',
-              }}
-                onMouseEnter={e => { e.currentTarget.style.borderColor = '#1B4FD8'; e.currentTarget.style.color = '#1B4FD8' }}
-                onMouseLeave={e => { e.currentTarget.style.borderColor = '#E2E8F0'; e.currentTarget.style.color = '#0A0F1E' }}
-              >{brand}</div>
-            ))}
+      <section style={{ padding: '2rem 0 3rem' }}>
+        <div className="container">
+          <div style={{ textAlign: 'center', marginBottom: '1.25rem', padding: '0 1.5rem' }}>
+            <p style={{ fontSize: '0.72rem', fontWeight: 800, color: '#94A3B8', textTransform: 'uppercase', letterSpacing: '0.12em' }}>
+              Trusted by 10,000+ customers
+            </p>
+            <h2 style={{ fontSize: '1.2rem', fontWeight: 800, color: '#0A0F1E', marginTop: '0.3rem', letterSpacing: '-0.02em' }}>
+              Our Trusted Brands
+            </h2>
           </div>
-          <div className="marquee-track-right">
-            {[...brandList].reverse().map((brand, i) => (
-              <div key={i} style={{
-                background: '#fff', border: '1px solid #E2E8F0',
-                borderRadius: '0px', padding: '0.625rem 1.5rem',
-                margin: '0 0.4rem', fontWeight: 800, fontSize: '0.83rem',
-                color: '#0A0F1E', whiteSpace: 'nowrap', flexShrink: 0,
-                transition: 'all 0.15s', cursor: 'default',
-              }}
-                onMouseEnter={e => { e.currentTarget.style.borderColor = '#1B4FD8'; e.currentTarget.style.color = '#1B4FD8' }}
-                onMouseLeave={e => { e.currentTarget.style.borderColor = '#E2E8F0'; e.currentTarget.style.color = '#0A0F1E' }}
-              >{brand}</div>
-            ))}
+          <div style={{ overflow: 'hidden' }}>
+            <div className="marquee-track-left" style={{ marginBottom: '0.625rem' }}>
+              {brandList.map((brand, i) => (
+                <div key={i} style={{
+                  background: '#fff', border: '1px solid #E2E8F0',
+                  borderRadius: '0px', padding: '0.625rem 1.5rem',
+                  margin: '0 0.4rem', fontWeight: 800, fontSize: '0.83rem',
+                  color: '#0A0F1E', whiteSpace: 'nowrap', flexShrink: 0,
+                  transition: 'all 0.15s', cursor: 'default',
+                }}
+                  onMouseEnter={e => { e.currentTarget.style.borderColor = '#1B4FD8'; e.currentTarget.style.color = '#1B4FD8' }}
+                  onMouseLeave={e => { e.currentTarget.style.borderColor = '#E2E8F0'; e.currentTarget.style.color = '#0A0F1E' }}
+                >{brand}</div>
+              ))}
+            </div>
+            <div className="marquee-track-right">
+              {[...brandList].reverse().map((brand, i) => (
+                <div key={i} style={{
+                  background: '#fff', border: '1px solid #E2E8F0',
+                  borderRadius: '0px', padding: '0.625rem 1.5rem',
+                  margin: '0 0.4rem', fontWeight: 800, fontSize: '0.83rem',
+                  color: '#0A0F1E', whiteSpace: 'nowrap', flexShrink: 0,
+                  transition: 'all 0.15s', cursor: 'default',
+                }}
+                  onMouseEnter={e => { e.currentTarget.style.borderColor = '#1B4FD8'; e.currentTarget.style.color = '#1B4FD8' }}
+                  onMouseLeave={e => { e.currentTarget.style.borderColor = '#E2E8F0'; e.currentTarget.style.color = '#0A0F1E' }}
+                >{brand}</div>
+              ))}
+            </div>
           </div>
         </div>
       </section>
