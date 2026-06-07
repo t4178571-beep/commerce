@@ -52,7 +52,7 @@ export default function Footer() {
                 <Zap size={15} color="#fff" />
               </div>
               <span style={{ fontWeight: 800, fontSize: '1.05rem', color: '#fff' }}>
-                Electro<span style={{ color: '#60A5FA' }}>Mart</span>
+                Electronic<span style={{ color: '#60A5FA' }}>Bajar</span>
               </span>
             </div>
             <p style={{ fontSize: '0.8rem', color: '#64748B', lineHeight: 1.7, marginBottom: '1.25rem', maxWidth: '220px' }}>
@@ -105,7 +105,7 @@ export default function Footer() {
               {[
                 { Icon: MapPin, text: '42 Electronics Hub, Sector 18, Noida, UP 201301' },
                 { Icon: Phone,  text: '+91 98765 43210' },
-                { Icon: Mail,   text: 'support@electromart.in' },
+                { Icon: Mail,   text: 'support@electronicbajar.in' },
               ].map(({ Icon, text }, i) => (
                 <div key={i} style={{ display: 'flex', gap: '0.625rem', alignItems: 'flex-start' }}>
                   <div style={{ width: '28px', height: '28px', borderRadius: '0px', background: '#1A1F35', border: '1px solid #2D3555', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
@@ -146,7 +146,7 @@ export default function Footer() {
           display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.5rem',
         }}>
           <p style={{ fontSize: '0.78rem', color: '#475569' }}>
-            © 2025 ElectroMart. All rights reserved.
+            © 2025 ElectronicBajar. All rights reserved.
           </p>
           <div style={{ display: 'flex', gap: '1.25rem' }}>
             {['Privacy Policy', 'Terms of Service', 'Refund Policy'].map(t => (

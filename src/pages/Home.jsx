@@ -57,7 +57,7 @@ function AdPopup({ onClose }) {
             background: 'rgba(255,255,255,0.12)', border: '2px dashed rgba(255,255,255,0.4)',
             borderRadius: '0px', padding: '0.625rem 1rem', textAlign: 'center',
           }}>
-            <span style={{ fontWeight: 900, color: '#fff', fontSize: '1.15rem', letterSpacing: '3px' }}>ELECTRO20</span>
+            <span style={{ fontWeight: 900, color: '#fff', fontSize: '1.15rem', letterSpacing: '3px' }}>EBAJAR20</span>
           </div>
           <div style={{
             width: '64px', height: '64px', background: 'rgba(255,255,255,0.12)',

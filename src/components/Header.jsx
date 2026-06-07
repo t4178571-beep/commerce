@@ -80,11 +80,11 @@ export default function Header() {
           <Link to="/" style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
             <img 
               src="/images/logo.png" 
-              alt="ElectroMart Logo" 
+              alt="ElectronicBajar Logo" 
               style={{ width: 'auto', height: '32px', objectFit: 'contain' }} 
             />
             <span style={{ fontWeight: 800, fontSize: '1.15rem', color: '#0A0F1E', letterSpacing: '-0.5px' }}>
-              Electro<span style={{ color: '#1B4FD8' }}>Mart</span>
+              Electronic<span style={{ color: '#1B4FD8' }}>Bajar</span>
             </span>
           </Link>
 
@@ -289,7 +289,7 @@ export default function Header() {
               padding: '1.25rem 1.25rem', borderBottom: '1px solid #E2E8F0',
             }}>
               <span style={{ fontWeight: 800, fontSize: '1.1rem', color: '#0A0F1E' }}>
-                Electro<span style={{ color: '#1B4FD8' }}>Mart</span>
+                Electronic<span style={{ color: '#1B4FD8' }}>Bajar</span>
               </span>
               <button onClick={() => setMobileOpen(false)} style={{
                 background: '#F1F5F9', border: 'none', cursor: 'pointer', color: '#374151',

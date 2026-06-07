@@ -1,7 +1,7 @@
 {
   "name": "istiyaak-e-commerce",
   "version": "1.0.0",
-  "description": "ElectroMart - Electronics & Appliances E-Commerce",
+  "description": "ElectronicBajar - Electronics & Appliances E-Commerce",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
